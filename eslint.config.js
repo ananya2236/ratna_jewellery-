@@ -23,13 +23,7 @@ export default defineConfig([
       },
     },
     rules: {
-      'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]' }],
+      'no-unused-vars': ['warn', { varsIgnorePattern: '^([A-Z_]|motion)$' }],
     },
   },
 ])
-
-module.exports = {
-  rules: {
-    "no-unused-vars": ["warn", { "varsIgnorePattern": "^motion$" }]
-  }
-}

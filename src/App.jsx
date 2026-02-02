@@ -1,7 +1,7 @@
 import React from 'react'
 import { Routes, Route } from 'react-router-dom'
 import Home from './pages/home.jsx';
-import Collection from './pages/collection.jsx';
+import Collection from './pages/Collection.jsx';
 import About from './pages/about.jsx';
 import Contact from './pages/contact.jsx';
 import Product from './pages/Product.jsx';
